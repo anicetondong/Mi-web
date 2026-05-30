@@ -48,8 +48,9 @@ export function HomePage() {
       style={{
         width: '100%',
         height: '100%',
-        objectFit: 'cover',
-        objectPosition: 'center center',
+        objectFit: "cover",
+        objectPosition: 'center center ',
+        
       }}
     />
   </div>
@@ -104,32 +105,34 @@ export function HomePage() {
         <GaleriaScroll images={galeriaImages} id="galeria-container" />
       </section>
 
-      {/* Horarios */}
-      <section id="horarios">
-        <h2><FaCalendarAlt style={{ marginRight: 8 }} />Horarios de Culto</h2>
-        <div className="horarios-grid">
-          {horarios.map((h) => (
-            <div key={h.dia} className="horario-card">
-              <h3>{h.dia}</h3>
-              <p><strong>Horario:</strong> {h.horario}</p>
-              <p>{h.tipo}</p>
-            </div>
-          ))}
+     <div style={{ display: 'flex', gap: '20px', flexWrap: "wrap" }}>
+  {/* Estadísticas */}
+  <section id="estadisticas" style={{ flex: 1 }}>
+    <h2><FaChartBar style={{ marginRight: 8 }} />Nuestra Iglesia</h2>
+    <div className="stats-grid">
+      {estadisticas.map((stat) => (
+        <div key={stat.label} className="stat-card">
+          <h3>{stat.valor}</h3>
+          <p>{stat.label}</p>
         </div>
-      </section>
+      ))}
+    </div>
+  </section>
 
-      {/* Estadísticas */}
-      <section id="estadisticas">
-        <h2><FaChartBar style={{ marginRight: 8 }} />Nuestra Iglesia</h2>
-        <div className="stats-grid">
-          {estadisticas.map((stat) => (
-            <div key={stat.label} className="stat-card">
-              <h3>{stat.valor}</h3>
-              <p>{stat.label}</p>
-            </div>
-          ))}
+  {/* Horarios */}
+  <section id="horarios" style={{ flex: 1 }}>
+    <h2><FaCalendarAlt style={{ marginRight: 8 }} />Horarios de Culto</h2>
+    <div className="horarios-grid">
+      {horarios.map((h) => (
+        <div key={h.dia} className="horario-card">
+          <h3>{h.dia}</h3>
+          <p><strong>Horario:</strong> {h.horario}</p>
+          <p>{h.tipo}</p>
         </div>
-      </section>
+      ))}
+    </div>
+  </section>
+</div>
 
       {/* Testimonios */}
       <section id="testimonios">

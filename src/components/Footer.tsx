@@ -2,8 +2,11 @@ import { Link } from 'react-router-dom'
 import {
   FaFacebookF, FaYoutube, FaInstagram, FaWhatsapp,
   FaEnvelope, FaHome, FaMicrophone, FaImages,
+  FaServer,
+  FaBible,
 } from 'react-icons/fa'
 import { useLanguage } from '../hooks/useLanguage'
+import { FaBook } from 'react-icons/fa';
 
 export function Footer() {
   const { t } = useLanguage()
@@ -21,10 +24,10 @@ export function Footer() {
           <div>
             <h4>Enlaces</h4>
             <ul>
-              <li><Link to="/"><FaHome style={{ marginRight: 6 }} />Inicio</Link></li>
+              <li><Link to="/"><FaBook style={{ marginRight: 6 }} />Inicio</Link></li>
               <li><Link to="/predicaciones"><FaMicrophone style={{ marginRight: 6 }} />Predicaciones</Link></li>
               <li><Link to="/galeria"><FaImages style={{ marginRight: 6 }} />Galería</Link></li>
-              <li><Link to="/servicios">Servicios</Link></li>
+              <li><Link to="/servicios"><FaBible style={{marginRight: 6 }} /> Servicios</Link></li>
 
             </ul>
           </div>

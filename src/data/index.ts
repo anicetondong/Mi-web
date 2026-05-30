@@ -95,7 +95,8 @@ export const testimonios = [
   { texto: 'Mi vida cambió completamente cuando acepté a Jesús en esta iglesia. Ahora tengo paz y propósito.',    autor: 'Aniceto Ndong' },
   { texto: 'La comunidad aquí es como una familia. Encontré apoyo y amor en cada hermano y hermana.',             autor: 'Baltazar Nvo' },
   { texto: 'Las predicaciones me han enseñado a conocer mejor a Dios y a vivir conforme a Su Palabra.',           autor: 'Antonia Nnegue' },
-  { texto: ' Mi vida ha cambiado despues de recibir al señor', autor: 'Felisa Mibuy'},
+  { texto: ' Mi vida ha cambiado despues de recibir al señor',                                                    autor: 'Felisa Mibuy'},
+  { texto: ' MI vida ha cambiado desde que fui bautizada',                                                        autor: 'Adelina Ayang'}, 
 ]
 
 export const galeriaImages: GaleriaImage[] = [
@@ -111,6 +112,7 @@ export const galeriaImages: GaleriaImage[] = [
   { src: 'image/ig2.jpg',     alt: 'Evento 10' },
   { src: 'image/JR.jpg',      alt: 'Evento 11' },
   { src: 'image/bau1.jpg',    alt: 'Evento 12' },
+  { src: 'image/nom.jpg',     alt: 'evento 13'},
 
 ]
 
@@ -152,4 +154,12 @@ export const bodas: { nombre: string; imagenes: GaleriaImage[] }[] = [
       { src: 'image/JoR.jpg', alt: 'Rosa' },
     ],
   },
+
+  {
+    nombre: 'Agapito y Crstobalna',
+    imagenes: [
+      { src: 'image/jpg', alt: 'Agapito'},
+      {src: 'image/jpg', alt: 'Roasa'},
+    ]  
+  }
 ]
